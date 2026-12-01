@@ -12,6 +12,8 @@ document.addEventListener('keydown', (e)=>{ if(e.key==='Escape' && mobileMenu.cl
    navigates straight to that collection's dedicated project page — there is
    no in-page modal here anymore; the full gallery, lightbox, and navigation
    live on the project page itself (see js/collection-gallery.js). */
+/* Set to true once real images are added to bring back the "6 Designs" badge on each card */
+const SHOW_DESIGN_COUNT = false;
 const categories = ['All','Branding','Logo Design','Social Media','Flyers & Posters','Packaging','Clothing','Advertising','Motion Graphics'];
 
 const projects = [
@@ -99,7 +101,7 @@ projects.forEach((p)=>{
   el.dataset.cat = p.cat;
   el.innerHTML = `
     <div class="p-visual"><img src="${p.thumb.src}" alt="${p.thumb.alt}" loading="lazy" decoding="async"></div>
-    <div class="p-badge">${p.count} Design${p.count === 1 ? '' : 's'}</div>
+    ${SHOW_DESIGN_COUNT ? `<div class="p-badge">${p.count} Design${p.count === 1 ? '' : 's'}</div>` : ''}
     <div class="p-overlay collection-overlay">
       <div class="p-cat">${p.cat}</div>
       <div class="p-title">${p.title}</div>

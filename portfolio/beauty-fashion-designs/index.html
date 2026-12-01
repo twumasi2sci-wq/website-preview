@@ -64,7 +64,7 @@
         </div>
         <div class="viewer-meta-row">
           <span class="viewer-meta-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg></span>
-          <div><div class="viewer-meta-k mono">Designs in this collection</div><div class="viewer-meta-v">3</div></div>
+          <div data-count><div class="viewer-meta-k mono">Designs in this collection</div><div class="viewer-meta-v">3</div></div>
         </div>
         <div class="viewer-meta-row">
           <span class="viewer-meta-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 1 0 0 18c1 0 2-.5 2-2 0-.7-.3-1.1-.6-1.5-.3-.4-.6-.8-.6-1.5 0-1 .8-2 2-2h2a4 4 0 0 0 4-4c0-4.5-4-7-8.8-7Z"/><circle cx="7.5" cy="10.5" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></span>
@@ -97,9 +97,9 @@
   <!-- THE COLLECTION -->
   <section class="wrap ph-gallery-section" id="collection">
     <div class="section-head reveal">
-      <div class="eyebrow">3 designs</div>
+      <div class="eyebrow" data-count>3 designs</div>
       <h2 class="section-title">The Collection</h2>
-      <p class="section-sub">Use the thumbnails or the arrows to browse all 3 designs. Click the main image for a full-screen view.</p>
+      <p class="section-sub">Use the thumbnails or the arrows to browse the work. Click the main image for a full-screen view.</p>
     </div>
 
     <div class="ph-primary-gallery reveal">
@@ -107,7 +107,7 @@
         <img id="phMainImg" src="../../images/placeholder.svg" alt="BEAUTY &amp; FASHION DESIGNS — image 1" loading="eager" decoding="async">
         <button class="viewer-design-nav prev" id="phDesignPrev" aria-label="Previous design">‹</button>
         <button class="viewer-design-nav next" id="phDesignNext" aria-label="Next design">›</button>
-        <div class="viewer-design-counter mono">IMAGE <strong id="phDesignCounterNum">01</strong> / 3</div>
+        <div class="viewer-design-counter mono" data-count>IMAGE <strong id="phDesignCounterNum">01</strong> / 3</div>
       </div>
       <div class="viewer-thumbs" id="phThumbs"></div>
     </div>
@@ -158,7 +158,7 @@
     <img id="lightboxImg" src="" alt="">
   </div>
   <button class="ph-lightbox-nav next" id="lightboxNext" aria-label="Next design">›</button>
-  <div class="ph-lightbox-counter mono">IMAGE <strong id="lightboxCounterNum">01</strong> / 3</div>
+  <div class="ph-lightbox-counter mono" data-count>IMAGE <strong id="lightboxCounterNum">01</strong> / 3</div>
 </div>
 
 <script>

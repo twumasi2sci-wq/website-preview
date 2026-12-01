@@ -954,3 +954,6 @@
   .hero{min-height:auto; padding-top:64px; padding-bottom:32px;}
   .hero-scroll{display:none;}
 }
+
+/* Design counts are hidden until real images are added. Delete this rule to bring them back. */
+[data-count]{display:none !important;}
