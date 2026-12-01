@@ -8,7 +8,7 @@
 const shirtDesigns = Array.from({length:13}, (_,i)=>{
   const n = String(i+1).padStart(2,'0');
   return {
-    src:`../../images/clothing/crimson-studio/crimson-studio-shirt-${n}.jpg`,
+    src:`../../images/placeholder.svg`,
     alt:`Crimson Studio T-shirt design ${n}`,
     label:`T-Shirt Design ${n}`
   };

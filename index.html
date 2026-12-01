@@ -5,25 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CRIMSON — Graphic Design &amp; Creative Studio</title>
 <meta name="description" content="CRIMSON is a creative graphic design studio specializing in branding, packaging, social media, and motion graphics that turn ideas into visual experiences.">
-<link rel="canonical" href="https://YOUR-DOMAIN.com/">
-<meta name="theme-color" content="#0A0A0C">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="CRIMSON Studio">
-<meta property="og:title" content="CRIMSON — Graphic Design &amp; Creative Studio">
-<meta property="og:description" content="CRIMSON is a creative graphic design studio specializing in branding, packaging, social media, and motion graphics that turn ideas into visual experiences.">
-<meta property="og:url" content="https://YOUR-DOMAIN.com/">
-<meta property="og:image" content="https://YOUR-DOMAIN.com/images/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="CRIMSON — Graphic Design &amp; Creative Studio">
-<meta name="twitter:description" content="CRIMSON is a creative graphic design studio specializing in branding, packaging, social media, and motion graphics that turn ideas into visual experiences.">
-<meta name="twitter:image" content="https://YOUR-DOMAIN.com/images/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/hero-scrub.css">
+<link rel="stylesheet" href="css/home-extra.css">
 </head>
 <body>
 
@@ -55,23 +42,68 @@
   <a href="/start-a-project/" class="nav-cta">Start a Project</a>
 </div>
 
-<main>
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="hero-bg"></div>
-    <div class="hero-grid-lines"></div>
-    <div class="hero-particles" id="particles"></div>
-    <div class="wrap hero-content">
-      <div class="hero-kicker"><strong>CRIMSON</strong> — GRAPHIC DESIGN &amp; CREATIVE STUDIO</div>
-      <h1 class="hero-headline">WE TURN IDEAS INTO <span class="accent">VISUAL EXPERIENCES.</span></h1>
-      <p class="hero-sub">Creative graphic design, branding, and visual solutions built to make brands stand out.</p>
-      <div class="hero-actions">
-        <a href="/portfolio/" class="btn btn-primary">View My Work</a>
-        <a href="/start-a-project/" class="btn btn-ghost">Start a Project</a>
+<main id="main" tabindex="-1">
+  <!-- HERO: scroll-scrubbed film -->
+  <section class="scrub" id="home" aria-label="CRIMSON introduction">
+    <div class="scrub-stage" id="stage">
+      <div class="poster" id="poster"></div>
+      <div class="still" aria-hidden="true"></div>
+      <video id="heroVid" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video>
+      <div class="scrim"></div>
+      <div class="hero-particles" id="particles"></div>
+      <div class="bands">
+        <div class="band b1" id="band1">
+          <div class="hero-kicker"><strong>CRIMSON</strong> — GRAPHIC DESIGN &amp; CREATIVE STUDIO</div>
+          <h1 class="hero-headline">WE TURN IDEAS INTO <span class="accent">VISUAL EXPERIENCES.</span></h1>
+        </div>
+        <div class="band b2" id="band2">
+          <p class="hero-sub">Creative graphic design, branding, and visual solutions built to make brands stand out.</p>
+          <div class="hero-actions">
+            <a href="/portfolio/" class="btn btn-primary">View My Work</a>
+            <a href="/start-a-project/" class="btn btn-ghost">Start a Project</a>
+          </div>
+        </div>
       </div>
+      <svg class="ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="126" style="stroke-dashoffset:var(--ld,126)"/></svg>
+      <div class="hero-scroll"><span>Scroll</span><span class="line"></span></div>
     </div>
-    <div class="hero-scroll"><span>Scroll</span><span class="line"></span></div>
   </section>
+  <section class="xs" id="look">
+      <div class="wrap look-wrap">
+        <div>
+          <p class="kicker rv" style="--i:0">Try a look</p>
+          <h2 class="rv" style="--i:1">Change everything. Stay recognizable.</h2>
+          <p class="lede rv" style="--i:2">One strong mark, worn many ways. Pick a look and watch the same mark carry it.</p>
+          <div class="chips rv" style="--i:3" role="group" aria-label="Choose a look for the sample poster">
+            <button class="chip" type="button" data-look="crimson" aria-pressed="true">Crimson</button>
+            <button class="chip" type="button" data-look="bone" aria-pressed="false">Bone</button>
+            <button class="chip" type="button" data-look="night" aria-pressed="false">Midnight</button>
+          </div>
+        </div>
+        <div class="rv" style="--i:2">
+          <div class="poster-card" id="posterCard" role="img" aria-label="A sample poster showing the CRIMSON mark in the chosen look">
+            <svg class="reg" viewBox="0 0 24 24" fill="none" stroke="#E9E2D8" stroke-width="1.2" aria-hidden="true" style="mix-blend-mode:difference"><circle cx="12" cy="12" r="6"/><path d="M12 0v24M0 12h24"/></svg>
+            <div class="face f-crimson on" data-face="crimson"><img src="assets/logo-mark-bone.png" alt="" width="700" height="629" loading="lazy"><p class="t">Your brand, recognized.</p><span class="s">Sample poster</span></div>
+            <div class="face f-bone" data-face="bone"><img src="assets/logo-mark.png" alt="" width="700" height="629" loading="lazy"><p class="t">Your brand, recognized.</p><span class="s">Sample poster</span></div>
+            <div class="face f-night" data-face="night"><img src="assets/logo-mark.png" alt="" width="700" height="629" loading="lazy"><p class="t">Your brand, recognized.</p><span class="s">Sample poster</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  <section class="xs" id="answers">
+      <div class="wrap faq-wrap">
+        <div>
+          <p class="kicker rv" style="--i:0">Answers</p>
+          <h2 class="rv" style="--i:1">The questions people ask first.</h2>
+        </div>
+        <div class="faq rv" style="--i:2">
+          <details><summary>How many changes do I get?<span class="plus" aria-hidden="true"></span></summary><p class="ans">Changes are part of the process. We agree the number of rounds with you before work starts, so there are no surprises.</p></details>
+          <details><summary>How long does it take?<span class="plus" aria-hidden="true"></span></summary><p class="ans">It depends on the project. We give you a date before we begin, and we tell you early if anything moves.</p></details>
+          <details><summary>Do I own the files?<span class="plus" aria-hidden="true"></span></summary><p class="ans">Yes. Once the project is paid for, the final files are yours.</p></details>
+          <details><summary>What does it cost?<span class="plus" aria-hidden="true"></span></summary><p class="ans">Every project is priced to its size. Tell us what you need and we send a clear quote before any work starts.</p></details>
+        </div>
+      </div>
+    </section>
 </main>
 
 <!-- FOOTER -->
@@ -93,16 +125,18 @@
     <div class="footer-bottom">
       <div class="footer-copy">© 2026 CRIMSON STUDIO. ALL RIGHTS RESERVED.</div>
       <div class="footer-social">
-        <a href="https://www.instagram.com/Crimson_wrld" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
-        <a href="https://www.facebook.com/profile.php?id=61593715563813&amp;mibextid=wwXlfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">FB</a>
-        <a href="https://www.tiktok.com/@crimson_wrld0" target="_blank" rel="noopener noreferrer" aria-label="TikTok">TT</a>
-        <a href="https://wa.me/233506084942" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>
+        <a href="https://www.instagram.com/Crimson_wrld" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+        <a href="https://www.facebook.com/profile.php?id=61593715563813" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+        <a href="https://www.tiktok.com/@crimson_wrld0" target="_blank" rel="noopener" aria-label="TikTok">TT</a>
+        <a href="https://wa.me/233506084942" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
       </div>
     </div>
   </div>
 </footer>
 
-<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+<script src="js/hero-scrub.js"></script>
+<script src="js/home-extra.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,32 @@
+:root{--tshadow:0 1px 2px rgba(5,5,10,.95),0 3px 12px rgba(5,5,10,.78),0 10px 44px rgba(5,5,10,.8);--ease:cubic-bezier(.22,.61,.36,1)}
+html,body{overflow-x:hidden;overflow-x:clip}
+.scrub{position:relative;height:400vh}
+.scrub-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--bg)}
+.scrub-stage .poster,.scrub-stage .still,.scrub-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background-size:cover;background-position:center}
+.scrub-stage .still{display:none;background-image:url('../assets/hero-ending.jpg')}
+.scrub-stage video{opacity:0;transition:opacity .8s var(--ease);will-change:transform;transform:translateZ(0)}
+.scrub-stage.video-ready video{opacity:1}
+.scrub-stage.video-failed video{display:none}
+.scrub-stage .scrim{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 120% 90% at 50% 45%,rgba(10,10,12,0) 35%,rgba(10,10,12,.62) 100%)}
+.scrub-stage .hero-particles{z-index:1}
+.bands{position:absolute;inset:0;display:grid;place-items:center;z-index:2;padding:0 24px}
+.band{grid-area:1/1;position:relative;text-align:center;max-width:980px;opacity:0;text-shadow:var(--tshadow);transform:translateY(calc((1 - var(--k,1))*18px))}
+.band.b1{opacity:1}
+.band::before{content:"";position:absolute;inset:-12% -8%;z-index:-1;pointer-events:none;opacity:calc(.25 + .75*var(--k,1));background:radial-gradient(ellipse 74% 62% at 50% 50%,rgba(5,5,10,.7) 0%,rgba(5,5,10,.46) 46%,rgba(5,5,10,0) 76%)}
+.band .btn{text-shadow:none}
+.band .hero-actions{justify-content:center}
+.band .hero-sub{margin-left:auto;margin-right:auto}
+.ring{position:absolute;left:50%;bottom:9vh;width:34px;height:34px;margin-left:-17px;z-index:3;color:var(--crimson-bright);transform:rotate(-90deg);transition:opacity .5s var(--ease)}
+.ring circle{transition:stroke-dashoffset .2s linear}
+.scrub-stage.video-ready .ring,.scrub-stage.video-failed .ring{opacity:0}
+@media (max-height:560px){.scrub-stage .hero-scroll{display:none}}
+@media (max-width:720px),(orientation:portrait) and (max-width:1024px),(orientation:portrait) and (pointer:coarse),(orientation:landscape) and (pointer:coarse) and (max-height:560px),(prefers-reduced-motion:reduce){
+  .scrub{height:100vh;height:100svh;min-height:640px}
+  .scrub-stage{position:relative;height:100vh;height:100svh;min-height:640px}
+  .scrub-stage .poster,.scrub-stage video,.ring{display:none}
+  .scrub-stage .still{display:block}
+  .bands{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;padding-top:84px}
+  .band,.band.b1{opacity:1!important;transform:none!important}
+}
+
+.band .hero-kicker{display:inline-block;padding:7px 14px;background:rgba(8,8,15,.55);border:1px solid rgba(96,96,126,.3);border-radius:10px;backdrop-filter:blur(10px);text-shadow:0 1px 3px rgba(5,5,10,.85);margin-bottom:18px}

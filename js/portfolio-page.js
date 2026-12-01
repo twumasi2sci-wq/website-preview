@@ -19,56 +19,56 @@ const projects = [
     id:'church-ministry', title:'CHURCH & MINISTRY DESIGNS', cat:'Flyers & Posters',
     desc:'A collection of event posters and campaign flyers created for churches and ministries, harvest services, conventions, and gospel programmes.',
     count:6,
-    thumb:{src:"../images/portfolio/church-ministry/6 x 4 copy (2).JPG", alt:"CHURCH & MINISTRY DESIGNS — collection thumbnail"},
+    thumb:{src:"../images/placeholder.svg", alt:"CHURCH & MINISTRY DESIGNS — collection thumbnail"},
     detailUrl:'/portfolio/church-ministry-designs/'
   },
   {
     id:'food-catering', title:'FOOD & CATERING DESIGNS', cat:'Advertising',
     desc:'A collection of promotional flyers created for restaurants, caterers, food products, and drink brands.',
     count:23,
-    thumb:{src:"../images/portfolio/food-catering/17 X 21 copy.jpg", alt:"FOOD & CATERING DESIGNS — collection thumbnail"},
+    thumb:{src:"../images/placeholder.svg", alt:"FOOD & CATERING DESIGNS — collection thumbnail"},
     detailUrl:'/portfolio/food-catering-designs/'
   },
   {
     id:'beauty-fashion', title:'BEAUTY & FASHION DESIGNS', cat:'Advertising',
     desc:'A collection of promotional designs created for beauty parlours, nail studios, and fashion-related businesses.',
     count:3,
-    thumb:{src:"../images/portfolio/beauty-fashion/104 x 117 copy.jpg", alt:"BEAUTY & FASHION DESIGNS — collection thumbnail"},
+    thumb:{src:"../images/placeholder.svg", alt:"BEAUTY & FASHION DESIGNS — collection thumbnail"},
     detailUrl:'/portfolio/beauty-fashion-designs/'
   },
   {
     id:'business-commercial', title:'BUSINESS & COMMERCIAL DESIGNS', cat:'Advertising',
     desc:'A collection of advertising designs created for local shops, bars, and general commercial businesses.',
     count:7,
-    thumb:{src:"../images/portfolio/business-commercial/Peace corner copy.jpg", alt:"BUSINESS & COMMERCIAL DESIGNS — collection thumbnail"},
+    thumb:{src:"../images/placeholder.svg", alt:"BUSINESS & COMMERCIAL DESIGNS — collection thumbnail"},
     detailUrl:'/portfolio/business-commercial-designs/'
   },
   {
     id:'school-education', title:'SCHOOL & EDUCATION DESIGNS', cat:'Flyers & Posters',
     desc:'A collection of promotional banners and posters created for schools and educational programmes.',
     count:3,
-    thumb:{src:"../images/portfolio/school-education/45 x 36  B.jpg", alt:"SCHOOL & EDUCATION DESIGNS — collection thumbnail"},
+    thumb:{src:"../images/placeholder.svg", alt:"SCHOOL & EDUCATION DESIGNS — collection thumbnail"},
     detailUrl:'/portfolio/school-education-designs/'
   },
   {
     id:'events-community', title:'EVENTS & COMMUNITY DESIGNS', cat:'Flyers & Posters',
     desc:'A community outreach poster created for a free health-screening event.',
     count:1,
-    thumb:{src:"../images/portfolio/events-community/Calvary copy.jpg", alt:"EVENTS & COMMUNITY DESIGNS — collection thumbnail"},
+    thumb:{src:"../images/placeholder.svg", alt:"EVENTS & COMMUNITY DESIGNS — collection thumbnail"},
     detailUrl:'/portfolio/events-community-designs/'
   },
   {
     id:'branding-logo', title:'BRANDING & LOGO DESIGN', cat:'Branding',
     desc:'A collection of logo and brand identity marks created for local businesses.',
     count:2,
-    thumb:{src:"../images/portfolio/branding-logo/3s.JPG", alt:"BRANDING & LOGO DESIGN — collection thumbnail"},
+    thumb:{src:"../images/placeholder.svg", alt:"BRANDING & LOGO DESIGN — collection thumbnail"},
     detailUrl:'/portfolio/branding-logo-designs/'
   },
   {
     id:'crimson-tshirts', title:'CRIMSON STUDIO T-SHIRT DESIGNS', cat:'Clothing',
     desc:'Creative custom T-shirt designs for Crimson Studio featuring bold character artwork, typography, distinctive graphic compositions, and a range of unique visual concepts.',
     count:13,
-    thumb:{src:"../images/clothing/crimson-studio/crimson-studio-shirt-01.jpg", alt:"CRIMSON STUDIO T-SHIRT DESIGNS — collection thumbnail"},
+    thumb:{src:"../images/placeholder.svg", alt:"CRIMSON STUDIO T-SHIRT DESIGNS — collection thumbnail"},
     detailUrl:'/portfolio/crimson-studio-t-shirt-designs/'
   },
 ];

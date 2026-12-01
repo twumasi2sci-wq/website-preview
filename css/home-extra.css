@@ -1,0 +1,44 @@
+.xs{--accent:var(--crimson);--accent-hover:var(--crimson-bright);--ease:cubic-bezier(.22,.61,.36,1);position:relative;padding:clamp(88px,13vw,168px) 0;overflow:hidden}
+.xs h2{font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(2rem,4.6vw,3.9rem);line-height:1.08;max-width:18ch;letter-spacing:-.01em}
+.xs .kicker{display:flex;align-items:center;gap:12px;margin-bottom:22px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-soft)}
+.xs .kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.xs .lede{margin-top:22px;color:var(--text-soft);max-width:46ch}
+.xs .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.xs.in .rv{opacity:1;transform:none;transition-delay:calc(var(--i,0)*90ms)}
+.xs.in.done .rv{transition-delay:0s}
+.mk{position:absolute;width:30px;height:30px;pointer-events:none}
+.mk i{position:absolute;background:var(--accent)}
+.mk i.h{left:0;right:0;height:1.5px;transform:scaleX(0);transition:transform 1.3s var(--ease) .25s}
+.mk i.v{top:0;bottom:0;width:1.5px;transform:scaleY(0);transition:transform 1.3s var(--ease) .25s}
+.mk.tl{top:clamp(28px,4vw,56px);left:clamp(14px,3vw,40px)}.mk.tr{top:clamp(28px,4vw,56px);right:clamp(14px,3vw,40px)}
+.mk.bl{bottom:clamp(28px,4vw,56px);left:clamp(14px,3vw,40px)}.mk.br{bottom:clamp(28px,4vw,56px);right:clamp(14px,3vw,40px)}
+.mk.tl i.h,.mk.tr i.h{top:0}.mk.bl i.h,.mk.br i.h{bottom:0}
+.mk.tl i.h,.mk.bl i.h{transform-origin:left}.mk.tr i.h,.mk.br i.h{transform-origin:right}
+.mk.tl i.v,.mk.bl i.v{left:0}.mk.tr i.v,.mk.br i.v{right:0}
+.mk.tl i.v,.mk.tr i.v{transform-origin:top}.mk.bl i.v,.mk.br i.v{transform-origin:bottom}
+.xs.in .mk i.h{transform:scaleX(1)}.xs.in .mk i.v{transform:scaleY(1)}
+@media (max-height:560px){.mk{display:none}}
+.look-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,96px);align-items:center}
+.chips{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px}
+.chip{font-family:'Inter',sans-serif;font-size:.95rem;color:var(--white);background:transparent;border:1px solid var(--line-bright);padding:11px 22px;border-radius:999px;cursor:pointer;transition:transform .4s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease)}
+.chip:hover{transform:translateY(-2px);border-color:var(--white)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+.poster-card{position:relative;aspect-ratio:4/5;max-width:520px;width:100%;margin:0 auto;border-radius:6px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 1px var(--line)}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7%;padding:10%;opacity:0;transition:opacity .9s var(--ease)}
+.face.on{opacity:1}
+.face img{width:62%;height:auto}
+.face .t{font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(1.05rem,2vw,1.5rem);letter-spacing:.02em;text-align:center}
+.face .s{position:absolute;left:6%;bottom:4%;font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.f-crimson{background:#C8102E;color:#F5F3F0}.f-bone{background:#E9E2D8;color:#0A0A0C}.f-night{background:#16131A;color:#F5F3F0}
+.poster-card .reg{position:absolute;right:6%;top:4%;width:22px;height:22px;opacity:.8;z-index:2}
+.faq-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(32px,6vw,96px)}
+.faq details{border-top:1px solid var(--line-bright)}.faq details:last-child{border-bottom:1px solid var(--line-bright)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font-family:'Unbounded',sans-serif;font-weight:600;font-size:clamp(1.05rem,1.6vw,1.3rem)}
+.faq summary::-webkit-details-marker{display:none}
+.faq .plus{position:relative;flex:none;width:18px;height:18px;transition:transform .5s var(--ease)}
+.faq .plus::before,.faq .plus::after{content:"";position:absolute;left:0;top:8px;width:18px;height:2px;background:var(--accent-hover)}
+.faq .plus::after{transform:rotate(90deg)}
+.faq details[open] .plus{transform:rotate(45deg)}
+.faq .ans{padding:0 0 28px;color:var(--text-soft);max-width:52ch}
+@media (max-width:860px){.look-wrap,.faq-wrap{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.xs .rv{opacity:1;transform:none}.mk i.h{transform:scaleX(1)}.mk i.v{transform:scaleY(1)}}
