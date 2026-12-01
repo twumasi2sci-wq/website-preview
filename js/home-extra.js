@@ -1,3 +1,9 @@
+/* ===== BRANDS WE'VE WORKED WITH =====
+   Put each logo (png/svg, ideally light or transparent) in /assets/brands/ and add a line here:
+   {name:'Brand name', logo:'assets/brands/brand.png'}   Leave the list empty to show placeholder slots. */
+const BRANDS = [];
+(function(){const ul=document.getElementById('brandStrip');if(!ul)return;
+  ul.innerHTML=BRANDS.length?BRANDS.map(b=>`<li><img src="${b.logo}" alt="${b.name}" loading="lazy"></li>`).join(''):Array.from({length:6},()=>'<li class="slot">Client logo</li>').join('')})();
 (function(){
 const secs=[...document.querySelectorAll('.xs')];
 secs.forEach(sec=>['tl','tr','bl','br'].forEach(c=>{const m=document.createElement('span');m.className='mk '+c;m.setAttribute('aria-hidden','true');m.innerHTML='<i class="h"></i><i class="v"></i>';sec.insertBefore(m,sec.firstChild)}));
